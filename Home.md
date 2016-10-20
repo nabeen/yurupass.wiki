@@ -26,9 +26,14 @@
 - イベントカレンダーを表示する
 - AdventCalendarを作成できる
 
-## 使いたい技術キーワード
+## 気になる技術キーワード
 - SPA
 - NoSQL
 - React
 - Redux
-
+- AWS Lambda
+- Firebase
+- Node.js
+- react-router
+- webpack
+- babel
