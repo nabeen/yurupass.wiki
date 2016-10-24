@@ -38,3 +38,5 @@
 - webpack
 - babel
 - Yarn
+- サーバーレスアーキテクチャ
+- Bluemix
